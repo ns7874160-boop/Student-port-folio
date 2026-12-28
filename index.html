@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple student portfolio website.">
+  <title>My Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">MyPortfolio</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">STUDENT • CREATOR • LEARNER</p>
+      <h1>Hello, I'm <span>[Your Name]</span>.</h1>
+      <p class="intro">I am learning web development and building small projects to improve my skills.</p>
+      <a class="button" href="#projects">Explore my work</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>I'm a student interested in technology, creativity, and problem-solving. I enjoy learning new skills and turning ideas into useful projects.</p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive website made with HTML and CSS to introduce myself and showcase my work.</p>
+          <span class="tag">HTML · CSS</span>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Replace this card with a short, truthful description of another project you have built.</p>
+          <span class="tag">In progress</span>
+        </article>
+        <article class="card">
+          <h3>What I'm Learning</h3>
+          <p>Currently exploring web development, programming fundamentals, and creative technology.</p>
+          <span class="tag">Learning</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p>Add a public contact method here only if you want visitors to reach you.</p>
+      <a class="button button-outline" href="mailto:your-email@example.com">Email me</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> [Your Name]. Built with HTML and CSS.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
